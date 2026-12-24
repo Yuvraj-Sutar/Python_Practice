@@ -1,6 +1,6 @@
 def factorial(values):
     L= []
-    i = 1
+    i = 1 
 
     while i <= values:
         L.append(i)
