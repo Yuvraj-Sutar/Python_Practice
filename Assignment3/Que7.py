@@ -19,6 +19,23 @@
 # d = {1: "one", 1: "ONE", 2: "two"}
 # print(d)  # Output: {1: 'ONE', 2: 'two'}
 
-r = range(5)
-print(r)  # Output: range(0, 5)
-print(list(r))  # Output: [0, 1, 2, 3, 4]
+# r = range(5)
+# print(r)  # Output: range(0, 5)
+# print(list(r))  # Output: [0, 1, 2, 3, 4]4
+
+# b = bytearray([65, 66, 67])
+# b[0] = 97
+# print(b)
+#   # Output: b'ABC'
+ 
+
+
+
+
+from sqlalchemy import false
+
+
+x= None
+
+print(type(x))  # Output: <class 'NoneType'>
+print(x == false)  # Output: False
