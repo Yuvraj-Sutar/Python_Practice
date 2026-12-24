@@ -19,4 +19,4 @@ if __name__ == "__main__":
 
 # Output:-
 # # Enter a number: 4
-# 4 8 12 16 20 24 28 32 36 40 
+# 4 8 12 16 20 24 28 32 36 40 git rebase --continue
