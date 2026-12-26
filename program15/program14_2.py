@@ -1,1 +1,0 @@
-checkeven = lambda No:(No % 2 == 0 ) 
