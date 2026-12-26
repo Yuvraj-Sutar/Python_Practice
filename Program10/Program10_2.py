@@ -1,15 +1,16 @@
 def summation(values):
-    L= []
-    i = 1
+    sum = 0
+    
 
-    while i <= values:
-        L.append(i)
-        i = i + 1
-    return sum(L)
+    while (values > 0):
+        sum = sum + values
+        values = values - 1
+    return sum
 
 def main():
     A = int(input("Enter a number: "))
-    print(summation(A))
+    ans=(summation(A))
+    print(ans)
 
 
 if __name__ == "__main__":
